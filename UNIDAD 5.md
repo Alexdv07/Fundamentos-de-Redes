@@ -24,8 +24,8 @@ Envía Segmentos mediante el uso de Puertos y utiliza los TCP o UDP
 #### Actividad 5.2
 
 ¿Qué es el UDP?
-Es un protocolo de transporte que manda paquetes de datos de forma rapida y sin conexion, no importa si estan en orden o llegan 
+Es un protocolo de transporte que manda paquetes de datos de forma rapida y sin conexion, no importa si están en orden o llegan en orden
 
 ¿Qué es TCP?
-Es el protocolo principal que garantiza que los datos lleguen completos, que no tengan errores y que esten en orden
+Es el protocolo principal que garantiza que los datos lleguen completos, que no tengan errores y que estén en orden
 
